@@ -5,7 +5,7 @@ USER app
 EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "app.jar"]
 
-FROM gradle:9.9.2-jdk25 AS build
+FROM gradle:9.9.3-jdk25 AS build
 WORKDIR /app
 COPY . /app/.
 RUN ./gradlew :bootstrap:bootJar --no-daemon
